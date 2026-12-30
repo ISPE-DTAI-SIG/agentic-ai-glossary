@@ -6,8 +6,8 @@
   <meta name="description" content="How the lexicon was developed, who contributed and how to cite it.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2246%22 fill=%22%23473697%22/><text x=%2250%22 y=%2265%22 text-anchor=%22middle%22 font-size=%2245%22 fill=%22white%22>AI</text></svg>">
   <title>About this resource | AI Lexicon for Pharmacoepidemiology</title>
-  <link rel="stylesheet" href="styles.css?v=layout78">
-
+  <link rel="stylesheet" href="styles.css?v=ad50496334e4">
+  <link rel="alternate" type="text/markdown" href="lexicon.md">
   
   
 </head>
@@ -25,7 +25,80 @@
     </nav>
   </header>
 
-  <main id="top"><section id="setup"><h1>About this resource</h1><p>The original 78 entries accompany <em>Introduction to Concepts in Artificial Intelligence and Machine Learning for Pharmacoepidemiologists: Agentic AI</em>.</p><h2>How to use the lexicon</h2><p>Search terms, definitions and context, or filter by category and first letter. Use the page numbers below the results to continue browsing.</p></section></main>
+  <main id="top">    <section id="about" class="about" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">AI lexicon for pharmacoepidemiology</p><h1 id="about-title">About this resource</h1>
+        <p>This lexicon pairs AI terminology with examples from drug and vaccine research, from selecting confounders to assessing a model’s performance.</p>
+        
+        <h3>How we developed the lexicon</h3>
+        <p>We began with 78 entries and compared definitions with scientific publications, regulatory guidance and technical documentation. Two reviewers separately assessed 59 draft entries. We used their feedback to revise definitions and separate related concepts. The expanded draft includes 105 entries across 5 categories.</p><p>Generative AI assisted with drafting and editing. The examples illustrate research tasks and do not report study findings. Links point to supporting or related material. Provisional references still need verification.</p>
+      </div>
+      <div>
+        <aside class="citation-block">
+          <h3>Suggested citation</h3>
+          <p>Diaz-Decaro J, Rashidi E, Pasha S, Wang S, Mahood D. AI lexicon for pharmacoepidemiology. Working draft, 29 December 2026.</p><a href="https://ispe-dtai-sig.github.io/agentic-ai-glossary/">https://ispe-dtai-sig.github.io/agentic-ai-glossary/</a>
+        </aside>
+        <p class="draft-note">Working draft · 29 December 2026</p>
+      </div>
+    </section>
+
+<section class="people"><h2>Contributors</h2><table><thead><tr><th scope="col">Contributor</th><th scope="col">Affiliation</th><th scope="col">ORCID iD</th></tr></thead><tbody><tr><th scope="row">John Diaz-Decaro</th><td data-label="Affiliation">Black Swan Causal Labs</td><td data-label="ORCID iD"><a href="https://orcid.org/0000-0001-6487-2113">0000-0001-6487-2113</a></td></tr>
+<tr><th scope="row">Emaan Rashidi</th><td data-label="Affiliation">Johns Hopkins Bloomberg School of Public Health</td><td data-label="ORCID iD"><a href="https://orcid.org/0009-0006-3272-227X">0009-0006-3272-227X</a></td></tr>
+<tr><th scope="row">Saamir Pasha</th><td data-label="Affiliation">Ontada, McKesson</td><td data-label="ORCID iD">Unconfirmed</td></tr>
+<tr><th scope="row">Shengfeng Wang</th><td data-label="Affiliation">School of Public Health, Peking University</td><td data-label="ORCID iD"><a href="https://orcid.org/0000-0001-9397-0409">0000-0001-9397-0409</a></td></tr>
+<tr><th scope="row">Duncan Mahood</th><td data-label="Affiliation">EpiToolsAI</td><td data-label="ORCID iD"><a href="https://orcid.org/0009-0009-6355-2543">0009-0009-6355-2543</a></td></tr>
+</tbody></table></section>
+<section id="setup" tabindex="-1" aria-labelledby="setup-title">
+<h2 id="setup-title">How to use this resource</h2>
+<figure class="map">
+<figcaption><strong>One lexicon · 105 terms</strong><span>Definitions, examples and sources</span></figcaption>
+<div class="branches">
+<div><h3>For people</h3><h4>Browse the website</h4>
+<p>Search by term or filter by category. Read a pharmacoepidemiology example and follow its sources.</p><a href="index.html#glossary">Browse terms →</a></div>
+<div><h3>For people and AI</h3><h4>Share the full text</h4>
+<p>Read <code>lexicon.md</code> yourself or attach it to a chat. Ask the assistant to use its definitions for that conversation.</p><a class="download-md" href="lexicon.md" download="lexicon.md" aria-label="Download all 105 terms in Markdown">
+        <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download Markdown</a></div>
+<div><h3>For AI assistants and agents</h3><h4>Apply the terminology</h4>
+<p>The skill combines <code>lexicon.md</code> with instructions in <code>SKILL.md</code> for choosing and comparing terms across tasks.</p><a class="download-md skill-link" href="pharmacoepi-ai-lexicon.zip" download="pharmacoepi-ai-lexicon.zip" aria-label="Download Skill as a ZIP file">
+        <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download Skill</a></div>
+</div>
+<div class="discovery"><b>Agent discovery</b><span><code>llms.txt</code> points compatible agents to the full text and skill instructions. People can skip this step.</span></div>
+</figure>
+<h2>Set up an AI assistant</h2>
+<p>Choose your platform below. For a reusable skill, download the ZIP above and review both text files. For a single chat, attach the Markdown file or paste the entries you need.</p>
+<details><summary>ChatGPT</summary><div>
+<ol><li>Open <b>Plugins</b> in the sidebar and select <b>Skills</b>.</li>
+<li>Select <b>Add</b>, then <b>Upload from your computer</b>. Choose the downloaded skill package if the file picker accepts ZIP files.</li>
+<li>Wait for the scan, review any notices and check that the skill is available before using it.</li></ol>
+<p>OpenAI lists eligible Business, Enterprise, Healthcare and Edu accounts. If the upload option or ZIP format is unavailable, attach the Markdown file to your chat.</p>
+<a href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt">ChatGPT setup guide</a></div></details>
+<details><summary>Claude</summary><div>
+<ol><li>Under <b>Settings → Capabilities</b>, enable <b>Code execution and file creation</b> or <b>Create and edit files</b>. An administrator may need to enable skills.</li>
+<li>Open <b>Plugins → Add → Upload plugin</b> and select the skill ZIP.</li>
+<li>Find the skill under <b>Your plugins</b> and make sure it is enabled.</li></ol>
+<p>If your sidebar says <b>Customize</b>, use <b>Customize → Skills → + → Create skill → Upload a skill</b>.</p>
+<a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Claude setup guide</a></div></details>
+<details><summary>Gemini</summary><div><ol><li>Sign in at <a href="https://gemini.google.com/">Gemini</a> on a computer. Select <b>Customize → Skills</b>. Look under <b>More</b> if needed.</li>
+<li>Select <b>Create → Upload</b>. Choose the ZIP or its extracted folder so Gemini receives both files.</li>
+<li>Click <b>Open</b>, then <b>Upload</b>. Check the instructions and reference file, then select <b>Create</b>.</li></ol>
+<p>This uses Gemini’s built-in skills. No MCP server is required.</p><a href="https://support.google.com/gemini/answer/17094296?hl=en">Gemini setup guide</a></div></details>
+<details><summary>For developers · OpenAI and Claude APIs</summary><div>
+<p>Configure the skill in the application that calls the model. Review the ZIP and keep the two files together. Use a specific skill version so collaborators can reproduce the setup.</p>
+<h3>OpenAI Responses API</h3><p>Upload the ZIP to <code>POST /v1/skills</code> using the multipart field <code>files</code>. Once the version is available, add a hosted shell tool with a <code>container_auto</code> environment. Include a <code>skill_reference</code> with its ID and version in <code>environment.skills</code>.</p>
+<a href="https://developers.openai.com/api/docs/guides/tools-skills">OpenAI setup and examples</a>
+<h3>Claude Messages API</h3><p>Upload the package as a custom skill through the Skills API. Enable the code execution tool and include the returned skill ID, type <code>custom</code> and version in <code>container.skills</code> on each relevant request. Follow the current guide for required headers.</p>
+<a href="https://platform.claude.com/docs/en/build-with-claude/skills-guide">Claude setup and examples</a>
+<p>For either API, a text-only application can supply relevant Markdown entries with each request. Check the terms in the response against the cited entries.</p></div></details>
+<details><summary>Gemini CLI and other agents</summary><div><p>For Gemini CLI, extract the ZIP. From the parent directory run <code>gemini skills install ./pharmacoepi-ai-lexicon</code>. In the interactive session, run <code>/skills reload</code> and <code>/skills list</code> to confirm discovery.</p>
+<p>For another agent that supports <a href="https://agentskills.io/specification">Agent Skills</a>, import the folder using its own installer. Keep both files together. For an assistant that only accepts text, paste the relevant entries into the chat.</p><a href="https://geminicli.com/docs/cli/using-agent-skills/">Gemini CLI guide</a></div></details>
+<h3>Need help with setup?</h3>
+<p><a href="https://github.com/ISPE-DTAI-SIG/agentic-ai-glossary/issues/new?title=Lexicon%20setup%20help">Open a GitHub issue</a> with your platform, the step you tried and a redacted error message. Issues are public. Omit credentials, patient information and confidential research. To contribute instructions or a fix, <a href="https://github.com/ISPE-DTAI-SIG/agentic-ai-glossary/compare">open a pull request</a> from your branch or fork.</p>
+</section>
+<section class="agents"><h2>How we make the lexicon available to agents</h2>
+<p>Each entry has the same identifier in the table and the Markdown file. This lets a reader check a term an assistant cites. The <a href="https://llmstxt.org/">proposed llms.txt convention</a> gives agents a directory of links so they can reach all 105 entries in a single file.</p>
+<p>The skill tells assistants to look up terms, distinguish related concepts and flag uncertainty in everyday discussions, study planning and writing. In pharmacogenomics, for instance, it helps describe the AI methods used to predict drug response. Genetic interpretation requires separate evidence.</p>
+<p>Agents must read the index or receive the files to use this resource. Installing the skill does not retrain a model or guarantee it will consult the lexicon. Download a fresh copy when the edition changes. We have not yet evaluated the effect on model accuracy or consistency.</p></section>
+</main>
   <footer><p>© 2026. All rights reserved.</p></footer>
 
 
