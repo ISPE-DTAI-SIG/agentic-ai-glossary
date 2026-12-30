@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search AI terms, definitions and examples from pharmacoepidemiology.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2246%22 fill=%22%23473697%22/><text x=%2250%22 y=%2265%22 text-anchor=%22middle%22 font-size=%2245%22 fill=%22white%22>AI</text></svg>">
+  <title>AI Lexicon for Pharmacoepidemiology</title>
+  <link rel="stylesheet" href="styles.css?v={{cache}}">
+  <link rel="alternate" type="text/markdown" href="lexicon.md">
+  
+  
+</head>
+<body>
+  <a class="skip-link" href="#glossary">Skip to terms</a>
+  
+
+  <header class="site-header">
+    <a class="brand" href="https://www.pharmacoepi.org/"><img src="ispe.png" alt="ISPE, International Society for Pharmacoepidemiology" width="439" height="101"></a>
+    <nav aria-label="Primary navigation">
+      <a aria-current="page" href="#glossary">Browse terms</a>
+      <a href="about.html">About this resource</a>
+      <a href="versions.html">Version history</a>
+      <a class="source-link" href="https://github.com/ISPE-DTAI-SIG/agentic-ai-glossary">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div><p class="eyebrow">Research resource <span>Working draft · {{iso}}</span></p><h1 id="page-title">AI lexicon for <span>pharmacoepidemiology</span></h1></div>
+    </section>
+
+    <section id="glossary" class="glossary" aria-labelledby="glossary-title">
+      <h2 id="glossary-title" class="visually-hidden">Glossary</h2>
+      <label class="search" for="search-input">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16.2 16.2 4.3 4.3"></path></svg>
+        <span class="visually-hidden">Search terms, definitions and examples</span>
+        <input id="search-input" type="search" placeholder="Search terms, definitions and examples" autocomplete="off">
+        
+      </label>
+
+      <div id="category-filters" class="filters" aria-label="Filter glossary by category"></div>
+
+      <div class="browse-row">
+        <span>Browse</span>
+        <div id="letter-filters" class="letters" aria-label="Filter glossary by first letter"></div>
+      </div>
+
+      <div class="count"><p id="result-count" tabindex="-1" role="status"></p><button id="reset" hidden>Clear filters</button><div class="downloads"><a class="help-link" href="about.html#setup">How to use the lexicon</a></div></div>
+      <div class="list-heading" aria-hidden="true">
+        <span>Term</span><span>Definition</span><span>Application in pharmacoepidemiology</span>
+      </div>
+      <div id="results" class="results"></div>
+      <p id="empty-state" class="empty" hidden>No terms match these filters.</p>
+      
+      
+      <nav id="pages" aria-label="Pages of terms"></nav>
+    </section>
+  </main>
+  <footer><p>© {{year}}. All rights reserved.</p></footer>
+  <script src="lexicon.js?v={{cache}}"></script>
+  <script src="app.js?v={{cache}}"></script>
+</body></html>
